@@ -1,0 +1,44 @@
+/* <Carousel responsive={responsive}>
+  <div>
+    <div className="slick-track" style={{ opacity: 1, width: '7680px' }}>
+      <div className="slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style={{ width: '2560px', position: 'relative', left: '0px', top: '0px', zIndex: 999, opacity: 1 }} role="tabpanel" id="slick-slide00" aria-describedby="slick-slide-control00">
+        <div className="jumbotron jumbotron-full-height d-flex" style={{ width: '100%', display: 'inline-block' }}>
+          <img className="main-content-background lazyload" 
+          data-src="https://www.totvs.com/wp-content/uploads/2024/01/banner-home-universo-2024.jpg" 
+          data-srcset="https://www.totvs.com/wp-content/uploads/2024/01/banner-mobile-home-universo-2023.jpg 1200w,https://www.totvs.com/wp-content/uploads/2024/01/banner-home-universo-2024.jpg 1900w " 
+          src="https://www.totvs.com/wp-content/uploads/2024/01/banner-home-universo-2024.jpg" 
+          srcSet="https://www.totvs.com/wp-content/uploads/2024/01/banner-mobile-home-universo-2023.jpg 1200w,https://www.totvs.com/wp-content/uploads/2024/01/banner-home-universo-2024.jpg 1900w "
+          />
+        </div>      
+      </div>
+    </div>
+  </div>
+  
+  <div>
+  <div className="slick-track" style={{ opacity: 1, width: '7680px' }}>
+      <div className="slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style={{ width: '2560px', position: 'relative', left: '0px', top: '0px', zIndex: 999, opacity: 1 }} role="tabpanel" id="slick-slide00" aria-describedby="slick-slide-control00">
+        <div className="jumbotron jumbotron-full-height d-flex" style={{ width: '100%', display: 'inline-block' }}>
+    <img className="main-content-background lazyload" 
+    data-src="https://www.totvs.com/wp-content/uploads/2024/01/banner-totvs-trabalhe-conosco-new.jpg" 
+    data-srcset="https://www.totvs.com/wp-content/uploads/2023/09/banner-mobile-trabalhe-conosco.jpg 1200w,https://www.totvs.com/wp-content/uploads/2024/01/banner-totvs-trabalhe-conosco-new.jpg 1900w " 
+    src="https://www.totvs.com/wp-content/uploads/2024/01/banner-totvs-trabalhe-conosco-new.jpg" 
+    srcSet="https://www.totvs.com/wp-content/uploads/2023/09/banner-mobile-trabalhe-conosco.jpg 1200w,https://www.totvs.com/wp-content/uploads/2024/01/banner-totvs-trabalhe-conosco-new.jpg 1900w" 
+    alt="" /></div>
+     </div>      
+      </div>
+    </div>
+  <div>
+  <div className="slick-track" style={{ opacity: 1, width: '7680px' }}>
+      <div className="slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style={{ width: '2560px', position: 'relative', left: '0px', top: '0px', zIndex: 999, opacity: 1 }} role="tabpanel" id="slick-slide00" aria-describedby="slick-slide-control00">
+        <div className="jumbotron jumbotron-full-height d-flex" style={{ width: '100%', display: 'inline-block' }}>
+    <img className="main-content-background lazyload" 
+    data-src="https://www.totvs.com/wp-content/uploads/2023/09/banner-totvs-gestao.jpg" 
+    data-srcset="https://www.totvs.com/wp-content/uploads/2023/09/banner-home-mobile-gestao.jpg 1200w,https://www.totvs.com/wp-content/uploads/2023/09/banner-totvs-gestao.jpg 1900w " 
+    src="https://www.totvs.com/wp-content/uploads/2023/09/banner-totvs-gestao.jpg" 
+    srcSet="https://www.totvs.com/wp-content/uploads/2023/09/banner-home-mobile-gestao.jpg 1200w,https://www.totvs.com/wp-content/uploads/2023/09/banner-totvs-gestao.jpg 1900w "/>
+     </div>      
+      </div>
+    </div>
+  </div>
+</Carousel>*/
+}

@@ -1,0 +1,115 @@
+.tecnologia {
+  #section-1 {color: rgb(73, 68, 64); font-size: 16px; padding-bottom: 80px; padding-top: 80px}
+  #div-1 {max-width: 100%}
+  #div-2 {padding-left: 15px; padding-right: 15px; width: 100%; margin: auto}
+  #div-3 {flex-wrap: wrap; display: flex; margin: -15px; font-size: 24px; color: rgb(54, 54, 54); font-weight: 900}
+  #article-1 {flex-basis: 100%; padding-left: 16px; padding-right: 16px; width: 100%}
+  #h2-1 {text-align: center; margin-bottom: 0.5rem}
+  #div-4 {flex-wrap: wrap; padding-top: 1.5rem; display: flex; margin: -15px; color: rgb(254, 172, 14); font-weight: 700; text-transform: uppercase}
+  #div-5 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-1 {text-align: center}
+  #img-1 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-1 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-6 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-2 {text-align: center}
+  #img-2 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-2 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-7 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-3 {text-align: center}
+  #img-3 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-3 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-8 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-4 {text-align: center}
+  #img-4 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-4 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-9 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-5 {text-align: center}
+  #img-5 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-5 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-10 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-6 {text-align: center}
+  #img-6 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-6 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-11 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-7 {text-align: center}
+  #img-7 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-7 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  #div-12 {flex-basis: 25%; padding-left: 16px; padding-right: 16px; width: 100%; max-width: 50%; margin-bottom: 1.5rem}
+  #a-8 {text-align: center}
+  #img-8 {cursor: pointer; display: initial; width: 100%; height: auto; min-width: 1px; min-height: 1px; max-width: 100%; border-radius: 20px}
+  #p-8 {cursor: pointer; font-weight: 900; margin-top: 0.5rem; margin-bottom: 1rem}
+  @media (min-width: 576px) {
+    #section-1 {
+      padding-top: 4rem !important; padding-right: 2rem !important; padding-bottom: 4rem !important; padding-left: 2rem !important;
+    }
+    #div-2 {
+      max-width: 540px !important;
+    }
+    #div-5 {
+      max-width: 33.3333% !important;
+    }
+    #div-6 {
+      max-width: 33.3333% !important;
+    }
+    #div-7 {
+      max-width: 33.3333% !important;
+    }
+    #div-8 {
+      max-width: 33.3333% !important;
+    }
+    #div-9 {
+      max-width: 33.3333% !important;
+    }
+    #div-10 {
+      max-width: 33.3333% !important;
+    }
+    #div-11 {
+      max-width: 33.3333% !important;
+    }
+    #div-12 {
+      max-width: 33.3333% !important;
+    }
+  }
+  @media (min-width: 768px) {
+    #div-2 {
+      max-width: 720px !important;
+    }
+    #article-1 {
+      max-width: 100% !important;
+    }
+    #div-5 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-6 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-7 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-8 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-9 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-10 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-11 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+    #div-12 {
+      max-width: 25% !important; margin-bottom: 0px !important;
+    }
+  }
+  @media (min-width: 992px) {
+    #div-2 {
+      max-width: 960px !important;
+    }
+  }
+  @media (min-width: 1200px) {
+    #div-2 {
+      max-width: 1140px !important;
+    }
+  }
+}
